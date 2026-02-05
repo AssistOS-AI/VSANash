@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="3b6264bf-50b7-455f-bbfc-a2e472f17085" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/AGENTS.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/antigravity_review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ro-index.html" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ro-specs/DS001-Vision.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ro-specs/DS002-Data-Model.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ro-specs/DS003-Representation-And-Operations.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ro-specs/DS004-Sharding-And-Routing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ro-specs/DS005-Evaluation-And-Metrics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ro-specs/DS006-Implementation-And-Testing-Plan.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/ro-specs/DS007-Evaluation-Problem-Suites.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/specs/DS001-Vision.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/specs/DS002-Data-Model.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/specs/DS003-Representation-And-Operations.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/specs/DS004-Sharding-And-Routing.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/specs/DS005-Evaluation-And-Metrics.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/specs/DS006-Implementation-And-Testing-Plan.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/docs/specs/DS007-Evaluation-Problem-Suites.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ro-antigravity_review.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/eval/generators.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/eval/scenarios.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hdc/BipolarShardedKB.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hdc/BipolarSpace.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hdc/XorMajorityShardedKB.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/hdc/bipolarSymbols.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kb/HrrMemory.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kb/RouterMemory.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kb/Shard.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kb/ShardedKB.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kb/SymbolSpace.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kb/cleanup.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kb/corruption.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/kb/jsonl.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/collisionGreedy.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/collisionGreedy2W.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/common.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/equilibrium.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/equilibrium2W.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/keyHash.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/keyPack.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/multiwrite.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/noSharding.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/relationHash.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/subjectHash.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/sharding/subjectHash2W.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/util/async.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/util/random.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vsa/complex.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vsa/fft.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vsa/hrr.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vsa/prng.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vsa/stats.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/vsa/symbols.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/eval/metrics.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/eval/runEval.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/eval/ui.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/eval/workerStrategy.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/cosine.test.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/hrr.test.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/norm.test.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/retrieval.test.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/superposition.test.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/symbols.test.mjs" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/unit/xorMajority.test.mjs" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="39Fmc4PvKJj86ZUtu7PXJe50rsl" />
+  <component name="ProjectLevelVcsManager">
+    <ConfirmationsSetting value="2" id="Add" />
+  </component>
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ASKED_ADD_EXTERNAL_FILES&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;WebServerToolWindowFactoryState&quot;: &quot;false&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;main&quot;,
+    &quot;last_opened_file_path&quot;: &quot;/home/salboaie/work/VSANash&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="MoveFile.RECENT_KEYS">
+      <recent name="$PROJECT_DIR$" />
+    </key>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="application-level" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="3b6264bf-50b7-455f-bbfc-a2e472f17085" name="Changes" comment="" />
+      <created>1770300268350</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1770300268350</updated>
+      <workItem from="1770300269399" duration="1444000" />
+      <workItem from="1770302941845" duration="2210000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <option name="ADD_EXTERNAL_FILES_SILENTLY" value="true" />
+  </component>
+</project>
